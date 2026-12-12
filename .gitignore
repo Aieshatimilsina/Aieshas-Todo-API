@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test coverage
+coverage/
+
+# Postman local workspace files (the importable collection JSON in postman/ stays)
+.postman/
+postman/collections/
+postman/globals/
